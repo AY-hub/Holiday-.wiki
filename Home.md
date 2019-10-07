@@ -12,4 +12,4 @@ Section heading
 1. Number
 1. Number
 
-[Go to page](www.google.com)
+[Go to website](www.google.com)
