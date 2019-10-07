@@ -4,7 +4,7 @@ Title
 Section heading 
 ------------------------
 
-*Bullets
+* Bullets
 
 1. Number
 1. Number
